@@ -1,0 +1,23 @@
+# Cxcl12 RNAscope 2.5 HD Brown, mouse hepatoduodenal ligament.
+# EFI planes extracted from .vsi with Bio-Formats (series 1): 4096 x 3000,
+# 0.1725 um/px, 20x/NA 0.75, 706 x 517 um per field, stack already flattened.
+# Signals = brown objects of 0.4-2.5 um equivalent diameter. Compartments from
+# the author's own biliary and exclude outlines; excluded = liver and anything
+# outside the hepatoduodenal ligament. Biliary wins where the two overlap.
+field,mouse,biliary_mm2,biliary_signals,biliary_per_mm2,stroma_mm2,stroma_signals,stroma_per_mm2,excluded_mm2,excluded_signals,excluded_per_mm2
+Cxcl12_mouse1_01,1,0.02162,1,46.3,0.02638,11,417.0,0.00000,0,0.0
+Cxcl12_mouse2_02,2,0.01095,0,0.0,0.02269,9,396.7,0.02268,1,44.1
+Cxcl12_mouse3_03,3,0.02048,3,146.5,0.00950,12,1263.1,0.06166,103,1670.5
+Cxcl12_mouse3_04,3,0.00756,0,0.0,0.01381,3,217.2,0.07384,65,880.3
+Cxcl12_mouse3_05,3,0.00182,1,548.3,0.01393,33,2369.4,0.08659,118,1362.8
+Cxcl12_mouse3_06,3,0.02692,1,37.2,0.01794,24,1337.9,0.09246,125,1351.9
+Cxcl12_mouse4_07,4,0.01700,1,58.8,0.05080,14,275.6,0.00173,0,0.0
+Cxcl12_mouse4_08,4,0.03393,4,117.9,0.01861,14,752.3,0.13035,91,698.1
+Cxcl12_mouse4_09,4,0.01034,3,290.2,0.03571,30,840.1,0.11673,74,633.9
+# per animal (fields pooled): mouse1 46 vs 417, mouse2 0 vs 397,
+#   mouse3 88 vs 1305, mouse4 131 vs 552 signals per mm2 (biliary vs stroma)
+# pooled over fields: biliary 14 signals / 0.1506 mm2 = 93 per mm2;
+#   stroma 150 / 0.2094 = 716 per mm2; ratio 7.7; 9 of 9 fields same direction
+# primary test: share of the ligament's signals in the stroma vs share of its
+#   area, paired by animal, t = 8.48, p = 0.0034, mean excess 34.5 points
+# paired t-test on rates, n = 4 animals: p = 0.061 (skewed, one zero)
