@@ -37,7 +37,8 @@ eCCA_AM80/
 ├── 03_invivo_tumor/             R — in vivo tumor growth / body weight / endpoint volume
 │   ├── Fig6_subcutaneous_WT_vs_KO.R             Figure 6B/C/D
 │   ├── Fig7_Am80_chemotherapy.R                 Figure 7C/7D and Supplementary Figure S3G
-│   └── Fig8_S4_Am80_antiPDL1.R                  Figure 8B + Supplementary Figure S4A/B
+│   ├── Fig8_S4_Am80_antiPDL1.R                  Figure 8B + Supplementary Figure S4A/B
+│   └── Fig8N_orthotopic_triple.R                Figure 8N: orthotopic IoTB, Am80 + chemotherapy + anti-PD-L1
 ├── 04_human_coexpression_FigS2/ Python — Meflin/Thy1 co-expression in human dCCA (dual immunofluorescence)
 │   ├── figS2_coexpr.py                          Cellpose segmentation + per-cell co-expression
 │   ├── plot_figS2.py                            Co-expression bar / pixel-colocalisation plots (Supplementary Figure S2A/B)
@@ -59,6 +60,7 @@ eCCA_AM80/
 │   ├── Fig1_data.csv            Per-field Meflin/Thy1 ISH counts (Figure 1D/1E)
 │   ├── ISH_Islr_Am80_subcutaneous.csv       Per-field Islr dot counts, 45 fields / 9 mice (Figure 7B)
 │   ├── ISH_Cxcl12_hepatoduodenal_fields.csv Per-field Cxcl12 counts by compartment (Figure S1D; Table S3)
+│   ├── IoTB_triple_combination.csv          Per-mouse tumor volumes before/after treatment, orthotopic IoTB (Figure 8N)
 │   ├── *.xlsx                   Quantification workbooks (image / in vivo)
 │   └── mask_polygons/           Region masks (JSON; per-Z polygons, world µm coordinates)
 └── output/                      Figures and tables are written here
